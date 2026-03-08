@@ -56,3 +56,4 @@ python -m npx_loop_crew.main --objective "print version" --npx_base "npx echo" -
 ```
 # o3c-test-clu-boucle-npx
 # o3c-test-clu-boucle-npx2
+# o3c-test-clu-boucle-npx2
